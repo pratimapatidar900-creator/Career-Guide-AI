@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CareerGuide AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <h2>CareerGuide AI</h2>
+    <button onclick="showSignup()">Get Started</button>
+</div>
+
+<!-- Landing Page -->
+<div id="home" class="container active">
+</div>
+
+<!-- Signup Page -->
+<div id="signup" class="container">
+    <div class="card">
+        <h2>Create Account</h2>
+        <input type="text" placeholder="Full Name">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <button onclick="showLogin()">Create Account</button>
+        <p>Already have an account? <span onclick="showLogin()">Login</span></p>
+    </div>
+</div>
+
+<!-- Login Page -->
+<div id="login" class="container">
+    <div class="card">
+        <h2>Welcome Back</h2>
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <button onclick="showHome()">Login</button>
+        <p>Don't have an account? <span onclick="showSignup()">Sign Up</span></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
